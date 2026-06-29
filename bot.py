@@ -1185,7 +1185,7 @@ async def grp_handler(msg:Message):
 #  MAIN
 # ═══════════════════════════════════════════════════════════
 async def main():
-    bot=Bot(token=BOT_TOKEN)
+    bot=Bot(token="8948161836:AAHYMk-B-wRA4vKNDQB_KTnZJTTMCetDXI0")
     dp=Dispatcher(storage=MemoryStorage())
     dp.include_router(R)
     me=await bot.get_me()
